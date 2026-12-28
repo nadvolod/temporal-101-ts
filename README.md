@@ -20,7 +20,7 @@ This is part of the Building Invincible Apps Using Temporal Udemy [course](TBD)
 
 <img alt="Nikolay Advolodkin" src="https://b1472923.smushcdn.com/1472923/wp-content/uploads/2024/10/IMG_1980-scaled.jpg?lossy=0&strip=1&webp=1" width="300">
 
-- 🔭 I'm the Chief Engineer at [Ultimate QA](www.ultimateqa.com) where we deliver world-class software development and Developer Advocacy as a Service.
+- 🔭 I'm a Staff Developer Advocate at Temporal and the founder of [UltimateQA](https://www.ultimateqa.com) where we deliver world-class software development and Developer Advocacy as a Service.
 - 💬 Ask me about environmentalism, veganism, test automation, and fitness
 - ⚡ Fun fact: I'm a Ukrainian, Russian, Jew that was born in Uzbekistan and raised in US (confusing, I know haha)
 - ✨ Follow for AI‑Driven Development tips, live demos, and testing hacks:
